@@ -1,5 +1,12 @@
 # @effect/sql-mssql
 
+## 4.2.2
+
+### Patch Changes
+
+- Updated dependencies [[`c9289cd`](https://github.com/Effect-TS/effect/commit/c9289cdf401700d9e7fa9118c7a85afb1cede288), [`87f3a8f`](https://github.com/Effect-TS/effect/commit/87f3a8f72dc5a662a4cf6eb9849b4e6adf2f3871), [`5f67e3f`](https://github.com/Effect-TS/effect/commit/5f67e3fc02de3ff52cc1542a216a6200ebc819b0), [`07f1307`](https://github.com/Effect-TS/effect/commit/07f1307f53d3586518ab5bab54587c712149697f), [`13d641d`](https://github.com/Effect-TS/effect/commit/13d641d4a6d9199bc4427124313b4501295b1052), [`0d150c5`](https://github.com/Effect-TS/effect/commit/0d150c5ee15e09f2d50803ca92ae50047752a48f), [`fc8c544`](https://github.com/Effect-TS/effect/commit/fc8c54436e6cc7ceb7dfa7ff44de81100c2953c5), [`c43bb6d`](https://github.com/Effect-TS/effect/commit/c43bb6d6c7406c3e0ea8bd0f178718aca5d4a832), [`5f904f6`](https://github.com/Effect-TS/effect/commit/5f904f6c278eaea14020c2b302f751a01f59c881), [`4b5820b`](https://github.com/Effect-TS/effect/commit/4b5820b0734d067e861e6b64d889211b0ea0a188)]:
+  - effect@4.2.2
+
 ## 4.2.1
 
 ### Patch Changes

@@ -1,5 +1,35 @@
 # effect
 
+## 4.2.2
+
+### Thanks to these issue reporters
+
+- @thewilkybarkid for [#11694](https://github.com/Effect-TS/effect/issues/11694)
+- @PlagueFPS for [#11673](https://github.com/Effect-TS/effect/issues/11673), [#11674](https://github.com/Effect-TS/effect/issues/11674)
+- @austeane for [#11671](https://github.com/Effect-TS/effect/issues/11671)
+
+### Patch Changes
+
+- [#11691](https://github.com/Effect-TS/effect/pull/11691) [`c9289cd`](https://github.com/Effect-TS/effect/commit/c9289cdf401700d9e7fa9118c7a85afb1cede288) - Fix persisted `WithTransaction` entity requests on entities with `disableFatalDefects` saving a deadlock, serialization failure or lost connection as a permanent defect reply; the request now runs again after a backoff.
+
+- [#11698](https://github.com/Effect-TS/effect/pull/11698) [`87f3a8f`](https://github.com/Effect-TS/effect/commit/87f3a8f72dc5a662a4cf6eb9849b4e6adf2f3871) - Add `Headers.LinkInput`, the link type accepted by `Headers.formatLink`, with optional `params`.
+
+- [#11679](https://github.com/Effect-TS/effect/pull/11679) [`5f67e3f`](https://github.com/Effect-TS/effect/commit/5f67e3fc02de3ff52cc1542a216a6200ebc819b0) - Fix `HtmlServerVite` dev page requests failing with HTTP 500 when a plugin such as `@cloudflare/vite-plugin` runs the `ssr` environment.
+
+- [#11646](https://github.com/Effect-TS/effect/pull/11646) [`07f1307`](https://github.com/Effect-TS/effect/commit/07f1307f53d3586518ab5bab54587c712149697f) - Add `Query.invalidate` and `Query.Cache`'s `invalidate` to invalidate queries, entries or a `Query.Tag` from an Effect. `Component.provide` no longer requires `Query.Cache` for a provided Layer.
+
+- [#11685](https://github.com/Effect-TS/effect/pull/11685) [`13d641d`](https://github.com/Effect-TS/effect/commit/13d641d4a6d9199bc4427124313b4501295b1052) - `RpcSerialization.layerSchemaBinary` now fails an oversized RPC request or reply with `MaxBufferSizeExceeded` instead of sending it, and socket receivers log a rejected frame and close the connection, failing its pending calls. Cluster treats these frame-size errors as terminal instead of retrying.
+
+- [#11686](https://github.com/Effect-TS/effect/pull/11686) [`0d150c5`](https://github.com/Effect-TS/effect/commit/0d150c5ee15e09f2d50803ca92ae50047752a48f) - `SocketOpenError` now carries the HTTP `status` of a rejected WebSocket upgrade when using `NodeWS.layerWebSocketConstructor`. Browsers hide the status.
+
+- [#11711](https://github.com/Effect-TS/effect/pull/11711) [`fc8c544`](https://github.com/Effect-TS/effect/commit/fc8c54436e6cc7ceb7dfa7ff44de81100c2953c5) - Remove dismissed `ToastProvider` toasts more promptly after their exit animations finish.
+
+- [#11680](https://github.com/Effect-TS/effect/pull/11680) [`c43bb6d`](https://github.com/Effect-TS/effect/commit/c43bb6d6c7406c3e0ea8bd0f178718aca5d4a832) - Fix Tab order in a non-modal `Popover`, `Dialog` or `Drawer`: the popup now follows the trigger it is open for, and Tab out of it closes it. `Html`'s `popover` takes a `source` option, the id of the element it shows from.
+
+- [#11681](https://github.com/Effect-TS/effect/pull/11681) [`5f904f6`](https://github.com/Effect-TS/effect/commit/5f904f6c278eaea14020c2b302f751a01f59c881) - `Component.provide` with only Layers no longer bundles the code that restores hosted providers' saved state.
+
+- [#11661](https://github.com/Effect-TS/effect/pull/11661) [`4b5820b`](https://github.com/Effect-TS/effect/commit/4b5820b0734d067e861e6b64d889211b0ea0a188) - Server rendering ignores `Command.interrupt`, and no longer reports Commands marked with the new `Command.skipOnServer` as `ServerCommandIssued`. `skipOnRestore`, `withParentSpan` and `afterRefetch` now accept Commands that never succeed.
+
 ## 4.2.1
 
 ### Thanks to these issue reporters
